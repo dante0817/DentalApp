@@ -1,0 +1,164 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Put custom class recipes inside components layer */
+@layer components {
+  /* index.css — add (inside @layer components) */
+  .actions-big .btn { @apply px-4 py-2 text-[15px] md:text-[16px] font-semibold rounded-xl; }
+
+  .card { @apply bg-white rounded-2xl shadow p-4; }
+  .card-muted { @apply bg-gray-50 border border-gray-200; }
+  .kpi { @apply bg-white rounded-2xl shadow p-5 border border-gray-100; }
+  .kpi-label { @apply text-xs uppercase tracking-wide text-gray-500; }
+  .kpi-value { @apply text-2xl md:text-3xl font-semibold; }
+
+  /* KPI color variants (use on the same element as .kpi) */
+  .kpi-brand   { @apply border-brand/30 bg-brand/5; }
+  .kpi-success { @apply border-emerald-200 bg-emerald-50; }
+  .kpi-warning { @apply border-amber-200 bg-amber-50; }
+  .kpi-danger  { @apply border-rose-200 bg-rose-50; }
+  .kpi-info    { @apply border-sky-200 bg-sky-50; }
+
+  /* Tabs — button-like, permanent fill, darker on hover */
+  .tab {
+    @apply inline-flex items-center justify-center
+           px-4 py-2 rounded-xl font-medium
+           border transition-all duration-150;
+  }
+  .tab:focus-visible { @apply outline-none ring-2 ring-brand/30; }
+  /* Active tab: brand-tinted (light) → solid on hover */
+  .tab-active { @apply bg-brand/10 text-brand border-brand/30; }
+  .tab-active:hover { @apply bg-brand text-white border-brand; }
+  /* Inactive tab: gray by default, slightly darker on hover */
+  .tab-inactive { @apply bg-gray-100 text-gray-600 border-gray-200; }
+  .tab-inactive:hover { @apply bg-gray-200 text-gray-800; }
+
+  /* Toolbar with soft vertical gradient */
+  .actions {
+    @apply rounded-xl p-2 flex flex-wrap gap-2 shadow
+           border border-blue-200
+           bg-gradient-to-b from-blue-50 to-green-50;
+  }
+  /* Optional: horizontally scrollable action bar */
+  .actions-scroll { @apply overflow-x-auto whitespace-nowrap; }
+
+  /* Buttons — permanently colored (light), darker on hover, equal width */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2
+           w-36 /* same width for all buttons */
+           px-4 py-2 rounded-xl font-bold
+           transition-all duration-150 shadow-sm hover:shadow;
+  }
+  .btn:focus-visible { @apply outline-none ring-2 ring-brand/30; }
+
+  /* Inactive/disabled buttons: gray */
+  .btn:disabled {
+    @apply bg-gray-200 text-gray-500 border border-gray-300
+           shadow-none opacity-100 pointer-events-none cursor-not-allowed;
+  }
+
+  /* Primary (brand) — light by default, solid on hover */
+  .btn-primary { @apply bg-brand/10 text-brand border border-brand/30; }
+  .btn-primary:hover,
+  .btn-primary:active { @apply bg-brand text-white border-brand; }
+
+  /* Solid color variants — light by default, solid on hover */
+  .btn-secondary { @apply bg-slate-100 text-slate-700 border border-slate-200; }
+  .btn-secondary:hover,
+  .btn-secondary:active { @apply bg-slate-700 text-white border-slate-700; }
+
+  .btn-success { @apply bg-emerald-100 text-emerald-700 border border-emerald-200; }
+  .btn-success:hover,
+  .btn-success:active { @apply bg-emerald-600 text-white border-emerald-600; }
+
+  .btn-warning { @apply bg-amber-100 text-amber-700 border border-amber-200; }
+  .btn-warning:hover,
+  .btn-warning:active { @apply bg-amber-500 text-white border-amber-500; }
+
+  .btn-danger { @apply bg-rose-100 text-rose-700 border border-rose-200; }
+  .btn-danger:hover,
+  .btn-danger:active { @apply bg-rose-600 text-white border-rose-600; }
+
+  .btn-info { @apply bg-sky-100 text-sky-700 border border-sky-200; }
+  .btn-info:hover,
+  .btn-info:active { @apply bg-sky-600 text-white border-sky-600; }
+
+  /* Outline variants (lightly filled too) */
+  .btn-outline { @apply bg-gray-100 text-gray-700 border border-gray-200 hover:bg-gray-200; }
+  .btn-outline-success { @apply bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100; }
+  .btn-outline-warning { @apply bg-amber-50 text-amber-700 border border-amber-200 hover:bg-amber-100; }
+  .btn-outline-danger  { @apply bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100; }
+  .btn-outline-info    { @apply bg-sky-50 text-sky-700 border border-sky-200 hover:bg-sky-100; }
+
+  /* ✅ Compact size for dense toolbars & small spaces */
+  .btn-sm,
+  .btn-compact { @apply w-auto min-w-0 px-2 py-1.5 text-xs rounded-lg; }
+
+  /* ✅ Icon-only button (square) */
+  .btn-icon { @apply w-9 h-9 p-0 rounded-lg justify-center; }
+
+  /* ✅ Auto-shrink buttons inside top action bars without touching others */
+  .actions .btn { @apply w-auto min-w-0 px-2 py-1.5 text-xs rounded-lg; }
+
+  /* Tables */
+  .table { @apply w-full text-sm; }
+  .table thead th { @apply text-left text-gray-500 font-medium px-3 py-2; }
+  .table tbody td { @apply px-3 py-2; }
+
+  /* Optional table flavors */
+  .table-zebra tbody tr:nth-child(odd) { @apply bg-gray-50; }
+  .table-sticky thead th { @apply sticky top-0 z-10 bg-white; }
+
+  /* Hero */
+  .hero { @apply rounded-2xl bg-gradient-to-r from-rose-100 to-red-50 border border-red-100; }
+  .hero-title { @apply text-2xl md:text-3xl font-bold text-brand; }
+
+  /* Form controls */
+  fieldset { @apply border border-gray-200 rounded-xl p-4; }
+  legend { @apply px-2 text-sm text-gray-600; }
+  label { @apply text-xs text-gray-600; }
+
+  input, select, textarea {
+    @apply border border-gray-300 rounded-xl px-3 py-2 w-full placeholder:text-gray-400;
+  }
+  input:focus, select:focus, textarea:focus { @apply outline-none ring-2 ring-brand/30 border-brand; }
+
+  /* Status badges (appointments, invoices, etc.) */
+  .badge { @apply inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium rounded-full border; }
+  .badge-success { @apply bg-emerald-50 text-emerald-700 border-emerald-200; }
+  .badge-warning { @apply bg-amber-50  text-amber-700  border-amber-200; }
+  .badge-danger  { @apply bg-rose-50   text-rose-700   border-rose-200; }
+  .badge-info    { @apply bg-sky-50    text-sky-700    border-sky-200; }
+  .badge-muted   { @apply bg-gray-100  text-gray-700   border-gray-200; }
+
+  /* Small colored dot for list rows */
+  .dot { @apply inline-block w-2 h-2 rounded-full; }
+
+  /* --- Compact toolbar buttons --- */
+  .actions-tight .btn {
+    @apply w-auto min-w-0 px-1.5 py-1 text-[11px] leading-none rounded-lg;
+  }
+}
+
+/* Extra utilities */
+@layer utilities {
+  /* Responsive KPI grid */
+  .grid-kpi { @apply grid gap-3 sm:grid-cols-2 lg:grid-cols-4; }
+
+  /* Auto-fit helper for cards/tiles */
+  .grid-autofit-sm { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .grid-autofit-md { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+
+  /* Chart sizing: apply to the container wrapping your charts */
+  .chart       { @apply h-[280px] md:h-[320px]; }
+  .chart-sm    { @apply h-[200px] md:h-[240px]; }   /* Use this to make graphs smaller */
+  .chart-xs    { @apply h-[160px] md:h-[200px]; }
+  .chart-lg    { @apply h-[360px] md:h-[420px]; }
+
+  /* Clamp cards with large charts or tables */
+  .max-h-card  { @apply max-h-[480px] overflow-auto; }
+
+  /* Subtle divider */
+  .divider { @apply h-px bg-gray-200 w-full; }
+}

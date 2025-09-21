@@ -1,0 +1,272 @@
+{
+  "settings": {
+    "clinicName": "flowbe7 - Swiss Aesthetic Dentistry",
+    "logo": "/logo.png",
+    "currency": "PHP",
+    "locale": "en-PH"
+  },
+  "patients": [
+    {
+      "id": "p1",
+      "createdAt": 1754740768270,
+      "info": {
+        "lastName": "Dela Cruz",
+        "firstName": "Juan",
+        "dateOfBirth": "1993-05-12",
+        "gender": "M",
+        "maritalStatus": "Single",
+        "occupation": "Engineer"
+      },
+      "contact": {
+        "phoneNumber": "02-8920-0000",
+        "mobilePhone": "09123456789",
+        "email": "juan@example.com",
+        "streetAddress": "123 Sampaguita St",
+        "city": "Quezon City",
+        "province": "Metro Manila",
+        "zipCode": "1100"
+      },
+      "insurance": {
+        "insuranceProvider": "PhilHealth",
+        "policyNumber": "PH-123",
+        "groupNumber": "A1",
+        "notes": ""
+      },
+      "medicalHistory": [
+        {
+          "id": "mh1",
+          "date": "2025-08-09",
+          "procedureName": "Oral Prophylaxis",
+          "diagnosis": "Plaque",
+          "treatment": "Cleaning",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "createdAt": 1754740768270,
+      "info": {
+        "lastName": "Santos",
+        "firstName": "Maria",
+        "dateOfBirth": "1997-08-22",
+        "gender": "F",
+        "maritalStatus": "Married",
+        "occupation": "Nurse"
+      },
+      "contact": {
+        "phoneNumber": "02-8123-0000",
+        "mobilePhone": "09987654321",
+        "email": "maria@example.com",
+        "streetAddress": "45 Mabini Ave",
+        "city": "Manila",
+        "province": "Metro Manila",
+        "zipCode": "1000"
+      },
+      "insurance": {
+        "insuranceProvider": "PhilHealth",
+        "policyNumber": "PH-456",
+        "groupNumber": "B1",
+        "notes": ""
+      },
+      "medicalHistory": []
+    },
+    {
+      "id": "1fb53347-a980-4c4b-8d1f-0feef8283de2",
+      "createdAt": 1754802336300,
+      "info": {
+        "lastName": "soneja",
+        "firstName": "dante",
+        "dateOfBirth": "2025-08-17",
+        "gender": "M",
+        "maritalStatus": "Single",
+        "occupation": "govt emp"
+      },
+      "contact": {
+        "phoneNumber": "9299254",
+        "mobilePhone": "09563589090",
+        "email": "dante0817@gmail.com",
+        "streetAddress": "salvacion",
+        "city": "virac",
+        "province": "catanduanes",
+        "zipCode": "1400"
+      },
+      "insurance": {
+        "insuranceProvider": "",
+        "policyNumber": "",
+        "groupNumber": "",
+        "notes": ""
+      },
+      "medicalHistory": []
+    }
+  ],
+  "services": [
+    {
+      "id": "s1",
+      "code": "OP01",
+      "name": "Oral Prophylaxis (Cleaning)",
+      "category": "Hygiene",
+      "cost": 1500,
+      "duration": 30,
+      "description": "Teeth cleaning."
+    },
+    {
+      "id": "s2",
+      "code": "TF01",
+      "name": "Tooth Filling",
+      "category": "Restoration",
+      "cost": 2500,
+      "duration": 45,
+      "description": "Composite filling."
+    },
+    {
+      "id": "s3",
+      "code": "TW01",
+      "name": "Teeth Whitening",
+      "category": "Cosmetic",
+      "cost": 8000,
+      "duration": 60,
+      "description": "Bleaching session."
+    },
+    {
+      "id": "4d23acd1-9ec7-4df8-83b7-14400e0b7a7f",
+      "code": "RC01",
+      "name": "Root Canal",
+      "category": "Restoration",
+      "cost": 3000,
+      "duration": 120,
+      "description": "k;lk"
+    }
+  ],
+  "stocks": [
+    {
+      "id": "i1",
+      "productName": "Gloves (box)",
+      "quantity": 25,
+      "reorderLevel": 10,
+      "reorderQuantity": 10,
+      "supplierId": "SUP-1",
+      "notes": ""
+    },
+    {
+      "id": "i2",
+      "productName": "Anesthetic (vial)",
+      "quantity": 40,
+      "reorderLevel": 20,
+      "reorderQuantity": 20,
+      "supplierId": "SUP-2",
+      "notes": ""
+    }
+  ],
+  "staff": [
+    {
+      "id": "st1",
+      "info": {
+        "firstName": "A.",
+        "middleName": "",
+        "lastName": "Gomez",
+        "positionName": "Dentist",
+        "gender": "M",
+        "hireDate": "2021-02-01",
+        "terminationDate": ""
+      },
+      "contact": {
+        "phoneNumber": "02-900-1111",
+        "mobilePhone": "09179990000",
+        "email": "gomez@clinic.com",
+        "streetAddress": "12 Pine",
+        "city": "QC",
+        "province": "Metro Manila",
+        "zipCode": "1100"
+      },
+      "wages": [
+        {
+          "id": "w1",
+          "date": "2025-07-01",
+          "basicWage": 40000,
+          "overtime": 2000,
+          "commission": 5000,
+          "allowance": 1500,
+          "bonus": 0,
+          "netWage": 48500
+        }
+      ],
+      "history": [
+        {
+          "id": "h1",
+          "date": "2025-01-10",
+          "performanceEvaluation": "Meets expectations",
+          "nextEvaluationDate": "2026-01-10",
+          "notes": ""
+        }
+      ],
+      "procedures": [
+        {
+          "id": "pr1",
+          "date": "2025-08-09",
+          "time": "10:00",
+          "patientName": "Juan Dela Cruz",
+          "mobilePhone": "09123456789",
+          "procedureName": "Cleaning",
+          "notes": "—",
+          "employeeId": "st1"
+        }
+      ]
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a1",
+      "patientId": "p1",
+      "serviceId": "s1",
+      "staffId": "st1",
+      "date": "2025-08-09",
+      "time": "10:00",
+      "status": "scheduled",
+      "confirmationStatus": "pending",
+      "reminderSent": true,
+      "notes": "First visit"
+    },
+    {
+      "id": "a2",
+      "patientId": "p2",
+      "serviceId": "s2",
+      "staffId": "st1",
+      "date": "2025-08-10",
+      "time": "14:30",
+      "status": "scheduled",
+      "confirmationStatus": "confirmed",
+      "reminderSent": true,
+      "notes": "Bring x-rays"
+    },
+    {
+      "id": "2b57397c-2809-4d79-a237-51ccfd083066",
+      "status": "scheduled",
+      "confirmationStatus": "pending",
+      "reminderSent": false,
+      "patientId": "1fb53347-a980-4c4b-8d1f-0feef8283de2",
+      "serviceId": "s2",
+      "staffId": "st1",
+      "date": "2025-08-22",
+      "time": "09:00",
+      "notes": ""
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv1",
+      "patientId": "p1",
+      "date": "2025-08-01",
+      "items": [
+        {
+          "serviceId": "s1",
+          "name": "Oral Prophylaxis (Cleaning)",
+          "price": 1500,
+          "qty": 1
+        }
+      ],
+      "total": 1500,
+      "status": "paid"
+    }
+  ]
+}

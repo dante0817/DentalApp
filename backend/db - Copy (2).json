@@ -1,0 +1,1843 @@
+{
+  "settings": {
+    "clinicName": "Flowbe7 Swiss Aesthetic Dentistry",
+    "logo": "/logo.png",
+    "currency": "PHP",
+    "locale": "en-PH"
+  },
+  "patients": [
+    {
+      "id": "p01",
+      "createdAt": 1754006400000,
+      "info": {
+        "lastName": "Reyes",
+        "firstName": "Alvin",
+        "dateOfBirth": "1990-05-21",
+        "gender": "M",
+        "maritalStatus": "Single",
+        "occupation": "Software Engineer",
+        "religion": "Roman Catholic",
+        "nationality": "Filipino",
+        "referringPerson": "Dianne Garcia",
+        "parentGuardian": {
+          "name": "",
+          "relationship": "",
+          "contact": ""
+        }
+      },
+      "contact": {
+        "phoneNumber": "0917-123-4567",
+        "mobilePhone": "0917-123-4567",
+        "email": "alvin.reyes@example.com",
+        "streetAddress": "12 Mango St.",
+        "city": "Makati",
+        "province": "Metro Manila",
+        "zipCode": "1200"
+      },
+      "insurance": {
+        "insuranceProvider": "PhilHealth",
+        "policyNumber": "PH-001",
+        "groupNumber": "",
+        "notes": ""
+      },
+      "medical": {
+        "general": {
+          "goodHealth": true,
+          "changedHealthPastYear": false,
+          "lastPhysicalExam": "2025-03-10",
+          "hospitalizations5y": "Appendectomy (2023)",
+          "physician": {
+            "name": "Dr. Santos",
+            "address": "123 Ayala Ave, Makati",
+            "phone": "02-7777-1212",
+            "reasonForCare": "Annual check-up"
+          }
+        },
+        "conditions": {
+          "cardiovascularDisease": false,
+          "congestiveHeartFailure": false,
+          "angina": false,
+          "heartAttack": false,
+          "heartMurmur": false,
+          "highBP": false,
+          "lowBP": false,
+          "arteriosclerosis": false,
+          "mitralValveProlapse": false,
+          "rheumaticHeartDisease": false,
+          "stroke": false,
+          "epilepsy": false,
+          "fainting": false,
+          "seizures": false,
+          "neurologicalDisorders": false,
+          "thyroidProblems": false,
+          "diabetesType1": false,
+          "diabetesType2": false,
+          "excessiveUrination": false,
+          "asthma": false,
+          "emphysema": false,
+          "bronchitis": false,
+          "persistentCough": false,
+          "tbExposure": false,
+          "ulcers": false,
+          "hepatitis": false,
+          "jaundice": false,
+          "gastroDisease": false,
+          "reflux": true,
+          "malnutrition": false,
+          "aidsHiv": false,
+          "std": false,
+          "recurrentInfections": false,
+          "coldSores": false,
+          "lupus": false,
+          "rheumatoidArthritis": false,
+          "osteoporosis": false,
+          "anemia": false,
+          "hemophilia": false,
+          "abnormalBleeding": false,
+          "cancer": false,
+          "chemoOrRadiation": false,
+          "sleepDisorders": false,
+          "nightSweats": false,
+          "headachesMigraines": false,
+          "kidneyProblems": false,
+          "dialysis": false,
+          "glaucoma": false,
+          "arthritis": false,
+          "snoring": false,
+          "otherNotes": "Occasional reflux after spicy food"
+        },
+        "allergies": {
+          "localAnesthetics": false,
+          "barbiturates": false,
+          "codeineNarcotics": false,
+          "latex": false,
+          "hayFever": false,
+          "food": false,
+          "penicillinAntibiotics": true,
+          "sulfaDrugs": false,
+          "metals": false,
+          "iodine": false,
+          "animals": false,
+          "other": {
+            "has": false,
+            "reaction": ""
+          }
+        },
+        "lifestyle": {
+          "tobaccoUse": "None",
+          "alcohol": {
+            "type": "Beer",
+            "frequency": "Weekends",
+            "drinksPer": "2"
+          },
+          "controlledSubstances": "",
+          "birthControlOrHormones": "",
+          "nursing": null,
+          "pregnant": null,
+          "pregnancyTrimester": ""
+        },
+        "medications": [
+          {
+            "id": "m1",
+            "name": "Omeprazole",
+            "dosage": "20 mg",
+            "purpose": "Reflux",
+            "timing": "Before breakfast"
+          }
+        ],
+        "tbScreening": {
+          "activeTB": false,
+          "cough3w": false,
+          "coughWithBlood": false,
+          "exposure": false
+        },
+        "dental": {
+          "reasonForConsult": "Cleaning & sensitivity",
+          "previousDentist": "Dr. Cruz",
+          "lastDentalVisit": "2024-11-10"
+        }
+      },
+      "medicalHistory": [
+        {
+          "id": "mh-p01-01",
+          "date": "2025-07-20",
+          "procedureName": "Oral Prophylaxis",
+          "diagnosis": "General plaque",
+          "treatment": "Scaling & polishing",
+          "notes": "Tolerated well"
+        },
+        {
+          "id": "mh-p01-02",
+          "date": "2025-08-10",
+          "procedureName": "Tooth Filling",
+          "diagnosis": "Class I caries #16",
+          "treatment": "Composite filling",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "createdAt": 1754092800000,
+      "info": {
+        "lastName": "Garcia",
+        "firstName": "Dianne",
+        "dateOfBirth": "1988-11-02",
+        "gender": "F",
+        "maritalStatus": "Married",
+        "occupation": "Teacher",
+        "religion": "Roman Catholic",
+        "nationality": "Filipino",
+        "referringPerson": "",
+        "parentGuardian": {
+          "name": "",
+          "relationship": "",
+          "contact": ""
+        }
+      },
+      "contact": {
+        "phoneNumber": "0917-555-1234",
+        "mobilePhone": "0917-555-1234",
+        "email": "dianne.garcia@example.com",
+        "streetAddress": "55 Sampaguita Rd.",
+        "city": "Pasig",
+        "province": "Metro Manila",
+        "zipCode": "1600"
+      },
+      "insurance": {
+        "insuranceProvider": "Maxicare",
+        "policyNumber": "MX-123",
+        "groupNumber": "",
+        "notes": "Co-pay 20%"
+      },
+      "medical": {
+        "general": {
+          "goodHealth": true,
+          "changedHealthPastYear": false,
+          "lastPhysicalExam": "2025-04-05",
+          "hospitalizations5y": "",
+          "physician": {
+            "name": "Dr. Valdez",
+            "address": "Pasig City",
+            "phone": "02-8123-4567",
+            "reasonForCare": "Routine care"
+          }
+        },
+        "conditions": {
+          "cardiovascularDisease": false,
+          "congestiveHeartFailure": false,
+          "angina": false,
+          "heartAttack": false,
+          "heartMurmur": false,
+          "highBP": false,
+          "lowBP": false,
+          "arteriosclerosis": false,
+          "mitralValveProlapse": false,
+          "rheumaticHeartDisease": false,
+          "stroke": false,
+          "epilepsy": false,
+          "fainting": false,
+          "seizures": false,
+          "neurologicalDisorders": false,
+          "thyroidProblems": false,
+          "diabetesType1": false,
+          "diabetesType2": false,
+          "excessiveUrination": false,
+          "asthma": false,
+          "emphysema": false,
+          "bronchitis": false,
+          "persistentCough": false,
+          "tbExposure": false,
+          "ulcers": false,
+          "hepatitis": false,
+          "jaundice": false,
+          "gastroDisease": false,
+          "reflux": false,
+          "malnutrition": false,
+          "aidsHiv": false,
+          "std": false,
+          "recurrentInfections": false,
+          "coldSores": false,
+          "lupus": false,
+          "rheumatoidArthritis": false,
+          "osteoporosis": false,
+          "anemia": false,
+          "hemophilia": false,
+          "abnormalBleeding": false,
+          "cancer": false,
+          "chemoOrRadiation": false,
+          "sleepDisorders": false,
+          "nightSweats": false,
+          "headachesMigraines": false,
+          "kidneyProblems": false,
+          "dialysis": false,
+          "glaucoma": false,
+          "arthritis": false,
+          "snoring": false,
+          "otherNotes": ""
+        },
+        "allergies": {
+          "localAnesthetics": false,
+          "barbiturates": false,
+          "codeineNarcotics": false,
+          "latex": false,
+          "hayFever": false,
+          "food": false,
+          "penicillinAntibiotics": false,
+          "sulfaDrugs": false,
+          "metals": false,
+          "iodine": false,
+          "animals": false,
+          "other": {
+            "has": false,
+            "reaction": ""
+          }
+        },
+        "lifestyle": {
+          "tobaccoUse": "None",
+          "alcohol": {
+            "type": "Wine",
+            "frequency": "Weekly",
+            "drinksPer": "1-2"
+          },
+          "controlledSubstances": "",
+          "birthControlOrHormones": "",
+          "nursing": null,
+          "pregnant": null,
+          "pregnancyTrimester": ""
+        },
+        "medications": [],
+        "tbScreening": {
+          "activeTB": false,
+          "cough3w": false,
+          "coughWithBlood": false,
+          "exposure": false
+        },
+        "dental": {
+          "reasonForConsult": "",
+          "previousDentist": "",
+          "lastDentalVisit": ""
+        }
+      },
+      "medicalHistory": []
+    },
+    {
+      "id": "p03",
+      "createdAt": 1754179200000,
+      "info": {
+        "lastName": "Santos",
+        "firstName": "Jerome",
+        "dateOfBirth": "1995-03-15",
+        "gender": "M",
+        "maritalStatus": "Single",
+        "occupation": "Barista",
+        "religion": "Christian",
+        "nationality": "Filipino",
+        "referringPerson": "",
+        "parentGuardian": {
+          "name": "",
+          "relationship": "",
+          "contact": ""
+        }
+      },
+      "contact": {
+        "phoneNumber": "0918-200-1122",
+        "mobilePhone": "0918-200-1122",
+        "email": "jerome.santos@example.com",
+        "streetAddress": "22 Molave St.",
+        "city": "Quezon City",
+        "province": "Metro Manila",
+        "zipCode": "1102"
+      },
+      "insurance": {
+        "insuranceProvider": "PhilHealth",
+        "policyNumber": "PH-221",
+        "groupNumber": "",
+        "notes": ""
+      },
+      "medical": {
+        "general": {
+          "goodHealth": true,
+          "changedHealthPastYear": false,
+          "lastPhysicalExam": "2024-12-01",
+          "hospitalizations5y": "",
+          "physician": {
+            "name": "",
+            "address": "",
+            "phone": "",
+            "reasonForCare": ""
+          }
+        },
+        "conditions": {
+          "cardiovascularDisease": false,
+          "congestiveHeartFailure": false,
+          "angina": false,
+          "heartAttack": false,
+          "heartMurmur": false,
+          "highBP": false,
+          "lowBP": false,
+          "arteriosclerosis": false,
+          "mitralValveProlapse": false,
+          "rheumaticHeartDisease": false,
+          "stroke": false,
+          "epilepsy": false,
+          "fainting": false,
+          "seizures": false,
+          "neurologicalDisorders": false,
+          "thyroidProblems": false,
+          "diabetesType1": false,
+          "diabetesType2": false,
+          "excessiveUrination": false,
+          "asthma": true,
+          "emphysema": false,
+          "bronchitis": false,
+          "persistentCough": false,
+          "tbExposure": false,
+          "ulcers": false,
+          "hepatitis": false,
+          "jaundice": false,
+          "gastroDisease": false,
+          "reflux": false,
+          "malnutrition": false,
+          "aidsHiv": false,
+          "std": false,
+          "recurrentInfections": false,
+          "coldSores": false,
+          "lupus": false,
+          "rheumatoidArthritis": false,
+          "osteoporosis": false,
+          "anemia": false,
+          "hemophilia": false,
+          "abnormalBleeding": false,
+          "cancer": false,
+          "chemoOrRadiation": false,
+          "sleepDisorders": false,
+          "nightSweats": false,
+          "headachesMigraines": false,
+          "kidneyProblems": false,
+          "dialysis": false,
+          "glaucoma": false,
+          "arthritis": false,
+          "snoring": false,
+          "otherNotes": ""
+        },
+        "allergies": {
+          "localAnesthetics": false,
+          "barbiturates": false,
+          "codeineNarcotics": false,
+          "latex": true,
+          "hayFever": false,
+          "food": false,
+          "penicillinAntibiotics": false,
+          "sulfaDrugs": false,
+          "metals": false,
+          "iodine": false,
+          "animals": false,
+          "other": {
+            "has": false,
+            "reaction": ""
+          }
+        },
+        "lifestyle": {
+          "tobaccoUse": "Former",
+          "alcohol": {
+            "type": "Beer",
+            "frequency": "Occasional",
+            "drinksPer": "1"
+          },
+          "controlledSubstances": "",
+          "birthControlOrHormones": "",
+          "nursing": null,
+          "pregnant": null,
+          "pregnancyTrimester": ""
+        },
+        "medications": [
+          {
+            "id": "m3-1",
+            "name": "Ibuprofen",
+            "dosage": "400 mg PRN",
+            "purpose": "Post-extraction pain",
+            "timing": "As needed"
+          }
+        ],
+        "tbScreening": {
+          "activeTB": false,
+          "cough3w": false,
+          "coughWithBlood": false,
+          "exposure": false
+        },
+        "dental": {
+          "reasonForConsult": "Post-op follow-up",
+          "previousDentist": "",
+          "lastDentalVisit": "2025-08-05"
+        }
+      },
+      "medicalHistory": [
+        {
+          "id": "mh-p03-01",
+          "date": "2025-08-05",
+          "procedureName": "Extraction",
+          "diagnosis": "Impacted #38",
+          "treatment": "Surgical extraction",
+          "notes": "Rx ibuprofen"
+        }
+      ]
+    },
+    {
+      "id": "p04",
+      "createdAt": 1754265600000,
+      "info": {
+        "lastName": "Lim",
+        "firstName": "Celine",
+        "dateOfBirth": "2001-09-01",
+        "gender": "F",
+        "maritalStatus": "Single",
+        "occupation": "Student",
+        "religion": "Christian",
+        "nationality": "Filipino",
+        "referringPerson": "",
+        "parentGuardian": {
+          "name": "",
+          "relationship": "",
+          "contact": ""
+        }
+      },
+      "contact": {
+        "phoneNumber": "0920-111-7788",
+        "mobilePhone": "0920-111-7788",
+        "email": "celine.lim@example.com",
+        "streetAddress": "7 Santol Ave.",
+        "city": "Manila",
+        "province": "Metro Manila",
+        "zipCode": "1003"
+      },
+      "insurance": {
+        "insuranceProvider": "Intellicare",
+        "policyNumber": "IC-889",
+        "groupNumber": "",
+        "notes": ""
+      },
+      "medical": {
+        "general": {
+          "goodHealth": true,
+          "changedHealthPastYear": false,
+          "lastPhysicalExam": "",
+          "hospitalizations5y": "",
+          "physician": {
+            "name": "",
+            "address": "",
+            "phone": "",
+            "reasonForCare": ""
+          }
+        },
+        "conditions": {
+          "cardiovascularDisease": false,
+          "congestiveHeartFailure": false,
+          "angina": false,
+          "heartAttack": false,
+          "heartMurmur": false,
+          "highBP": false,
+          "lowBP": false,
+          "arteriosclerosis": false,
+          "mitralValveProlapse": false,
+          "rheumaticHeartDisease": false,
+          "stroke": false,
+          "epilepsy": false,
+          "fainting": false,
+          "seizures": false,
+          "neurologicalDisorders": false,
+          "thyroidProblems": false,
+          "diabetesType1": false,
+          "diabetesType2": false,
+          "excessiveUrination": false,
+          "asthma": false,
+          "emphysema": false,
+          "bronchitis": false,
+          "persistentCough": false,
+          "tbExposure": false,
+          "ulcers": false,
+          "hepatitis": false,
+          "jaundice": false,
+          "gastroDisease": false,
+          "reflux": false,
+          "malnutrition": false,
+          "aidsHiv": false,
+          "std": false,
+          "recurrentInfections": false,
+          "coldSores": false,
+          "lupus": false,
+          "rheumatoidArthritis": false,
+          "osteoporosis": false,
+          "anemia": false,
+          "hemophilia": false,
+          "abnormalBleeding": false,
+          "cancer": false,
+          "chemoOrRadiation": false,
+          "sleepDisorders": false,
+          "nightSweats": false,
+          "headachesMigraines": false,
+          "kidneyProblems": false,
+          "dialysis": false,
+          "glaucoma": false,
+          "arthritis": false,
+          "snoring": false,
+          "otherNotes": ""
+        },
+        "allergies": {
+          "localAnesthetics": false,
+          "barbiturates": false,
+          "codeineNarcotics": false,
+          "latex": false,
+          "hayFever": false,
+          "food": false,
+          "penicillinAntibiotics": false,
+          "sulfaDrugs": false,
+          "metals": false,
+          "iodine": false,
+          "animals": false,
+          "other": {
+            "has": false,
+            "reaction": ""
+          }
+        },
+        "lifestyle": {
+          "tobaccoUse": "None",
+          "alcohol": {
+            "type": "",
+            "frequency": "",
+            "drinksPer": ""
+          },
+          "controlledSubstances": "",
+          "birthControlOrHormones": "",
+          "nursing": null,
+          "pregnant": null,
+          "pregnancyTrimester": ""
+        },
+        "medications": [],
+        "tbScreening": {
+          "activeTB": false,
+          "cough3w": false,
+          "coughWithBlood": false,
+          "exposure": false
+        },
+        "dental": {
+          "reasonForConsult": "",
+          "previousDentist": "",
+          "lastDentalVisit": ""
+        }
+      },
+      "medicalHistory": []
+    },
+    {
+      "id": "p05",
+      "createdAt": 1754352000000,
+      "info": {
+        "lastName": "Cruz",
+        "firstName": "Marvin",
+        "dateOfBirth": "1983-01-10",
+        "gender": "F",
+        "maritalStatus": "Married",
+        "occupation": "Driver",
+        "religion": "",
+        "nationality": "Filipino",
+        "referringPerson": "",
+        "parentGuardian": {
+          "name": "",
+          "relationship": "",
+          "contact": ""
+        }
+      },
+      "contact": {
+        "phoneNumber": "0917-888-0099",
+        "mobilePhone": "0917-888-0099",
+        "email": "marvin.cruz@example.com",
+        "streetAddress": "101 Banaba Ext.",
+        "city": "Taguig",
+        "province": "Metro Manila",
+        "zipCode": "1630"
+      },
+      "insurance": {
+        "insuranceProvider": "PhilHealth",
+        "policyNumber": "PH-557",
+        "groupNumber": "",
+        "notes": ""
+      },
+      "medical": {
+        "general": {
+          "goodHealth": true,
+          "changedHealthPastYear": false,
+          "lastPhysicalExam": "",
+          "hospitalizations5y": "",
+          "physician": {
+            "name": "",
+            "address": "",
+            "phone": "",
+            "reasonForCare": ""
+          }
+        },
+        "conditions": {
+          "cardiovascularDisease": false,
+          "congestiveHeartFailure": false,
+          "angina": false,
+          "heartAttack": false,
+          "heartMurmur": false,
+          "highBP": false,
+          "lowBP": false,
+          "arteriosclerosis": false,
+          "mitralValveProlapse": false,
+          "rheumaticHeartDisease": false,
+          "stroke": false,
+          "epilepsy": false,
+          "fainting": false,
+          "seizures": false,
+          "neurologicalDisorders": false,
+          "thyroidProblems": false,
+          "diabetesType1": false,
+          "diabetesType2": false,
+          "excessiveUrination": false,
+          "asthma": false,
+          "emphysema": false,
+          "bronchitis": false,
+          "persistentCough": false,
+          "tbExposure": false,
+          "ulcers": false,
+          "hepatitis": false,
+          "jaundice": false,
+          "gastroDisease": false,
+          "reflux": false,
+          "malnutrition": false,
+          "aidsHiv": false,
+          "std": false,
+          "recurrentInfections": false,
+          "coldSores": false,
+          "lupus": false,
+          "rheumatoidArthritis": false,
+          "osteoporosis": false,
+          "anemia": false,
+          "hemophilia": false,
+          "abnormalBleeding": false,
+          "cancer": false,
+          "chemoOrRadiation": false,
+          "sleepDisorders": false,
+          "nightSweats": false,
+          "headachesMigraines": false,
+          "kidneyProblems": false,
+          "dialysis": false,
+          "glaucoma": false,
+          "arthritis": false,
+          "snoring": false,
+          "otherNotes": ""
+        },
+        "allergies": {
+          "localAnesthetics": false,
+          "barbiturates": false,
+          "codeineNarcotics": false,
+          "latex": false,
+          "hayFever": false,
+          "food": false,
+          "penicillinAntibiotics": false,
+          "sulfaDrugs": false,
+          "metals": false,
+          "iodine": false,
+          "animals": false,
+          "other": {
+            "has": false,
+            "reaction": ""
+          }
+        },
+        "lifestyle": {
+          "tobaccoUse": "None",
+          "alcohol": {
+            "type": "",
+            "frequency": "",
+            "drinksPer": ""
+          },
+          "controlledSubstances": "",
+          "birthControlOrHormones": "",
+          "nursing": null,
+          "pregnant": null,
+          "pregnancyTrimester": ""
+        },
+        "medications": [],
+        "tbScreening": {
+          "activeTB": false,
+          "cough3w": false,
+          "coughWithBlood": false,
+          "exposure": false
+        },
+        "dental": {
+          "reasonForConsult": "",
+          "previousDentist": "",
+          "lastDentalVisit": ""
+        },
+        "meds": {
+          "currentMedications": "",
+          "herbalSupplements": "",
+          "vitamins": "",
+          "anticoagulants": false,
+          "bisphosphonates": false,
+          "steroids": false
+        },
+        "habits": {
+          "smoke": false,
+          "vape": false,
+          "alcohol": false,
+          "recreationalDrugs": false,
+          "frequency": {
+            "smoke": "",
+            "alcohol": "",
+            "drugs": ""
+          }
+        },
+        "dentalRisks": {
+          "teethSensitivity": false,
+          "clenching": false,
+          "grinding": false,
+          "mouthBreathing": false,
+          "snoring": false,
+          "dryMouth": false,
+          "gumBleeding": false,
+          "gumSwelling": false,
+          "looseTeeth": false,
+          "badBreath": false
+        },
+        "femaleHealth": {
+          "pregnant": false,
+          "weeksPregnant": "",
+          "dueDate": "",
+          "nursing": false,
+          "birthControl": false,
+          "menopause": false,
+          "hormoneTherapy": false
+        },
+        "other": {
+          "previousSeriousIllnesses": "",
+          "surgeries": "",
+          "specialDiet": "",
+          "physicianCareReason": "",
+          "reactionToDentalTreatment": "",
+          "otherConditions": ""
+        }
+      },
+      "medicalHistory": []
+    },
+    {
+      "id": "p06",
+      "createdAt": 1754438400000,
+      "info": {
+        "lastName": "Ramos",
+        "firstName": "Ivy",
+        "dateOfBirth": "1992-07-18",
+        "gender": "F",
+        "maritalStatus": "Single",
+        "occupation": "Graphic Designer",
+        "religion": "",
+        "nationality": "Filipino",
+        "referringPerson": "",
+        "parentGuardian": {
+          "name": "",
+          "relationship": "",
+          "contact": ""
+        }
+      },
+      "contact": {
+        "phoneNumber": "0917-444-6677",
+        "mobilePhone": "0917-444-6677",
+        "email": "ivy.ramos@example.com",
+        "streetAddress": "9 Narra Lane",
+        "city": "Mandaluyong",
+        "province": "Metro Manila",
+        "zipCode": "1550"
+      },
+      "insurance": {
+        "insuranceProvider": "Maxicare",
+        "policyNumber": "MX-778",
+        "groupNumber": "",
+        "notes": ""
+      },
+      "medical": {
+        "general": {
+          "goodHealth": true,
+          "changedHealthPastYear": false,
+          "lastPhysicalExam": "",
+          "hospitalizations5y": "",
+          "physician": {
+            "name": "",
+            "address": "",
+            "phone": "",
+            "reasonForCare": ""
+          }
+        },
+        "conditions": {
+          "cardiovascularDisease": false,
+          "congestiveHeartFailure": false,
+          "angina": false,
+          "heartAttack": false,
+          "heartMurmur": false,
+          "highBP": false,
+          "lowBP": false,
+          "arteriosclerosis": false,
+          "mitralValveProlapse": false,
+          "rheumaticHeartDisease": false,
+          "stroke": false,
+          "epilepsy": false,
+          "fainting": false,
+          "seizures": false,
+          "neurologicalDisorders": false,
+          "thyroidProblems": false,
+          "diabetesType1": false,
+          "diabetesType2": false,
+          "excessiveUrination": false,
+          "asthma": false,
+          "emphysema": false,
+          "bronchitis": false,
+          "persistentCough": false,
+          "tbExposure": false,
+          "ulcers": false,
+          "hepatitis": false,
+          "jaundice": false,
+          "gastroDisease": false,
+          "reflux": false,
+          "malnutrition": false,
+          "aidsHiv": false,
+          "std": false,
+          "recurrentInfections": false,
+          "coldSores": false,
+          "lupus": false,
+          "rheumatoidArthritis": false,
+          "osteoporosis": false,
+          "anemia": false,
+          "hemophilia": false,
+          "abnormalBleeding": false,
+          "cancer": false,
+          "chemoOrRadiation": false,
+          "sleepDisorders": false,
+          "nightSweats": false,
+          "headachesMigraines": false,
+          "kidneyProblems": false,
+          "dialysis": false,
+          "glaucoma": false,
+          "arthritis": false,
+          "snoring": false,
+          "otherNotes": ""
+        },
+        "allergies": {
+          "localAnesthetics": false,
+          "barbiturates": false,
+          "codeineNarcotics": false,
+          "latex": false,
+          "hayFever": false,
+          "food": false,
+          "penicillinAntibiotics": false,
+          "sulfaDrugs": false,
+          "metals": false,
+          "iodine": false,
+          "animals": false,
+          "other": {
+            "has": false,
+            "reaction": ""
+          }
+        },
+        "lifestyle": {
+          "tobaccoUse": "None",
+          "alcohol": {
+            "type": "",
+            "frequency": "",
+            "drinksPer": ""
+          },
+          "controlledSubstances": "",
+          "birthControlOrHormones": "",
+          "nursing": null,
+          "pregnant": null,
+          "pregnancyTrimester": ""
+        },
+        "medications": [],
+        "tbScreening": {
+          "activeTB": false,
+          "cough3w": false,
+          "coughWithBlood": false,
+          "exposure": false
+        },
+        "dental": {
+          "reasonForConsult": "",
+          "previousDentist": "",
+          "lastDentalVisit": ""
+        }
+      },
+      "medicalHistory": []
+    },
+    {
+      "id": "464a9dc3-8858-4f1d-8659-e630be37b99d",
+      "createdAt": 1756458838919,
+      "info": {
+        "lastName": "soneja",
+        "firstName": "dante",
+        "dateOfBirth": "",
+        "gender": "M",
+        "maritalStatus": "Single",
+        "occupation": "",
+        "religion": "",
+        "nationality": "",
+        "referringPerson": "",
+        "parentGuardian": ""
+      },
+      "contact": {
+        "phoneNumber": "",
+        "mobilePhone": "",
+        "email": "",
+        "streetAddress": "",
+        "city": "",
+        "province": "",
+        "zipCode": ""
+      },
+      "insurance": {
+        "insuranceProvider": "",
+        "policyNumber": "",
+        "groupNumber": "",
+        "notes": ""
+      },
+      "medical": {
+        "general": {
+          "goodHealth": false,
+          "changedHealthPastYear": true,
+          "lastPhysicalExam": "1967-08-17",
+          "hospitalizations5y": "",
+          "physician": {
+            "name": "",
+            "address": "",
+            "phone": "",
+            "reasonForCare": ""
+          }
+        },
+        "conditions": {
+          "cardiovascularDisease": false,
+          "congestiveHeartFailure": false,
+          "angina": false,
+          "heartAttack": false,
+          "heartMurmur": false,
+          "highBP": false,
+          "lowBP": false,
+          "arteriosclerosis": true,
+          "mitralValveProlapse": false,
+          "rheumaticHeartDisease": false,
+          "stroke": false,
+          "epilepsy": false,
+          "fainting": true,
+          "seizures": false,
+          "neurologicalDisorders": false,
+          "thyroidProblems": false,
+          "diabetesType1": false,
+          "diabetesType2": false,
+          "excessiveUrination": false,
+          "asthma": false,
+          "emphysema": false,
+          "bronchitis": true,
+          "persistentCough": false,
+          "tbExposure": false,
+          "ulcers": false,
+          "hepatitis": false,
+          "jaundice": false,
+          "gastroDisease": false,
+          "reflux": false,
+          "malnutrition": true,
+          "aidsHiv": false,
+          "std": false,
+          "recurrentInfections": false,
+          "coldSores": false,
+          "lupus": true,
+          "rheumatoidArthritis": false,
+          "osteoporosis": false,
+          "anemia": false,
+          "hemophilia": false,
+          "abnormalBleeding": false,
+          "cancer": false,
+          "chemoOrRadiation": false,
+          "sleepDisorders": false,
+          "nightSweats": false,
+          "headachesMigraines": false,
+          "kidneyProblems": false,
+          "dialysis": false,
+          "glaucoma": false,
+          "arthritis": false,
+          "snoring": false,
+          "otherNotes": ""
+        },
+        "allergies": {
+          "localAnesthetics": true,
+          "barbiturates": false,
+          "codeineNarcotics": false,
+          "latex": false,
+          "hayFever": false,
+          "food": false,
+          "penicillinAntibiotics": false,
+          "sulfaDrugs": false,
+          "metals": false,
+          "iodine": false,
+          "animals": false,
+          "other": {
+            "has": false,
+            "reaction": ""
+          }
+        },
+        "lifestyle": {
+          "tobaccoUse": false,
+          "alcohol": {
+            "type": "",
+            "frequency": "",
+            "drinksPer": ""
+          },
+          "controlledSubstances": false,
+          "birthControlOrHormones": true,
+          "nursing": false,
+          "pregnant": true,
+          "pregnancyTrimester": ""
+        },
+        "medications": [
+          {
+            "id": "6ce4deea-d3f6-41a7-a9e5-2601b2d2f864",
+            "name": "sss",
+            "dosage": "12",
+            "purpose": "hjk",
+            "timing": ""
+          }
+        ],
+        "tbScreening": {
+          "activeTB": true,
+          "cough3w": false,
+          "coughWithBlood": false,
+          "exposure": false
+        },
+        "dental": {
+          "reasonForConsult": "",
+          "previousDentist": "",
+          "lastDentalVisit": ""
+        },
+        "meds": {
+          "currentMedications": "",
+          "herbalSupplements": "",
+          "vitamins": "",
+          "anticoagulants": false,
+          "bisphosphonates": false,
+          "steroids": false
+        },
+        "habits": {
+          "smoke": false,
+          "vape": false,
+          "alcohol": false,
+          "recreationalDrugs": false,
+          "frequency": {
+            "smoke": "",
+            "alcohol": "",
+            "drugs": ""
+          }
+        },
+        "dentalRisks": {
+          "teethSensitivity": false,
+          "clenching": false,
+          "grinding": false,
+          "mouthBreathing": false,
+          "snoring": false,
+          "dryMouth": false,
+          "gumBleeding": false,
+          "gumSwelling": false,
+          "looseTeeth": false,
+          "badBreath": false
+        },
+        "femaleHealth": {
+          "pregnant": false,
+          "weeksPregnant": "",
+          "dueDate": "",
+          "nursing": false,
+          "birthControl": false,
+          "menopause": false,
+          "hormoneTherapy": false
+        },
+        "other": {
+          "previousSeriousIllnesses": "",
+          "surgeries": "",
+          "specialDiet": "",
+          "physicianCareReason": "",
+          "reactionToDentalTreatment": "",
+          "otherConditions": ""
+        }
+      },
+      "medicalHistory": []
+    }
+  ],
+  "staff": [
+    {
+      "id": "st01",
+      "info": {
+        "firstName": "Mia",
+        "middleName": "D.",
+        "lastName": "Santiago",
+        "positionName": "Dentist",
+        "gender": "F",
+        "hireDate": "2023-06-15",
+        "terminationDate": ""
+      },
+      "contact": {
+        "phoneNumber": "02-7777-1234",
+        "mobilePhone": "0917-999-0000",
+        "email": "mia.santiago@flowbe7dental.ph",
+        "streetAddress": "34 Pine St.",
+        "city": "Manila",
+        "province": "Metro Manila",
+        "zipCode": "1000"
+      },
+      "wages": [
+        {
+          "id": "wg-st01-01",
+          "date": "2025-07-15",
+          "basicWage": 45000,
+          "overtime": 2000,
+          "commission": 5000,
+          "allowance": 1500,
+          "bonus": 0,
+          "netWage": 53500
+        },
+        {
+          "id": "wg-st01-02",
+          "date": "2025-08-15",
+          "basicWage": 45000,
+          "overtime": 1000,
+          "commission": 4000,
+          "allowance": 1500,
+          "bonus": 0,
+          "netWage": 51500
+        }
+      ],
+      "history": [
+        {
+          "id": "hi-st01-01",
+          "date": "2025-06-30",
+          "performanceEvaluation": "Exceeds expectations",
+          "nextEvaluationDate": "2025-12-30",
+          "notes": "High patient satisfaction"
+        }
+      ],
+      "procedures": [
+        {
+          "id": "pr-st01-01",
+          "date": "2025-08-10",
+          "time": "10:00",
+          "patientName": "Reyes, Alvin",
+          "mobilePhone": "0917-123-4567",
+          "procedureName": "Tooth Filling",
+          "notes": "Composite resin",
+          "employeeId": "st01"
+        }
+      ]
+    },
+    {
+      "id": "st02",
+      "info": {
+        "firstName": "Luis",
+        "middleName": "",
+        "lastName": "Reyes",
+        "positionName": "Dental Assistant",
+        "gender": "M",
+        "hireDate": "2024-02-01",
+        "terminationDate": ""
+      },
+      "contact": {
+        "phoneNumber": "",
+        "mobilePhone": "0917-111-2222",
+        "email": "luis.reyes@flowbe7dental.ph",
+        "streetAddress": "12 Daisy St.",
+        "city": "Pasig",
+        "province": "Metro Manila",
+        "zipCode": "1600"
+      },
+      "wages": [],
+      "history": [],
+      "procedures": []
+    },
+    {
+      "id": "st03",
+      "info": {
+        "firstName": "Hannah",
+        "middleName": "T.",
+        "lastName": "Go",
+        "positionName": "Dental Hygienist",
+        "gender": "F",
+        "hireDate": "2023-10-10",
+        "terminationDate": ""
+      },
+      "contact": {
+        "phoneNumber": "",
+        "mobilePhone": "0917-300-4411",
+        "email": "hannah.go@flowbe7dental.ph",
+        "streetAddress": "789 Laurel Ave.",
+        "city": "Quezon City",
+        "province": "Metro Manila",
+        "zipCode": "1103"
+      },
+      "wages": [],
+      "history": [],
+      "procedures": []
+    },
+    {
+      "id": "st04",
+      "info": {
+        "firstName": "Paolo",
+        "middleName": "V.",
+        "lastName": "Navarro",
+        "positionName": "Orthodontist",
+        "gender": "M",
+        "hireDate": "2022-08-20",
+        "terminationDate": ""
+      },
+      "contact": {
+        "phoneNumber": "02-8123-8899",
+        "mobilePhone": "0917-888-7766",
+        "email": "paolo.navarro@flowbe7dental.ph",
+        "streetAddress": "45 Santolan Rd.",
+        "city": "San Juan",
+        "province": "Metro Manila",
+        "zipCode": "1500"
+      },
+      "wages": [],
+      "history": [],
+      "procedures": []
+    },
+    {
+      "id": "st05",
+      "info": {
+        "firstName": "Nina",
+        "middleName": "K.",
+        "lastName": "Tan",
+        "positionName": "Receptionist",
+        "gender": "F",
+        "hireDate": "2024-05-05",
+        "terminationDate": ""
+      },
+      "contact": {
+        "phoneNumber": "",
+        "mobilePhone": "0917-223-7788",
+        "email": "nina.tan@flowbe7dental.ph",
+        "streetAddress": "12 Pine Ridge",
+        "city": "Mandaluyong",
+        "province": "Metro Manila",
+        "zipCode": "1550"
+      },
+      "wages": [],
+      "history": [],
+      "procedures": []
+    }
+  ],
+  "services": [
+    {
+      "id": "s01",
+      "code": "SRV-001",
+      "name": "Oral Prophylaxis",
+      "category": "Cleaning",
+      "cost": 1800,
+      "duration": 45,
+      "description": "Scaling and polishing"
+    },
+    {
+      "id": "s02",
+      "code": "SRV-002",
+      "name": "Tooth Filling (Composite)",
+      "category": "Restorative",
+      "cost": 2500,
+      "duration": 60,
+      "description": "Composite resin filling"
+    },
+    {
+      "id": "s03",
+      "code": "SRV-003",
+      "name": "Tooth Extraction (Simple)",
+      "category": "Surgery",
+      "cost": 3000,
+      "duration": 40,
+      "description": "Simple extraction"
+    },
+    {
+      "id": "s04",
+      "code": "SRV-004",
+      "name": "Root Canal Therapy",
+      "category": "Endodontics",
+      "cost": 12000,
+      "duration": 120,
+      "description": "Single tooth RCT"
+    },
+    {
+      "id": "s05",
+      "code": "SRV-005",
+      "name": "Dental X-ray",
+      "category": "Imaging",
+      "cost": 800,
+      "duration": 20,
+      "description": "Periapical radiograph"
+    },
+    {
+      "id": "s06",
+      "code": "SRV-006",
+      "name": "Teeth Whitening",
+      "category": "Cosmetic",
+      "cost": 9000,
+      "duration": 90,
+      "description": "In-clinic bleaching"
+    },
+    {
+      "id": "s07",
+      "code": "SRV-007",
+      "name": "Orthodontic Consultation",
+      "category": "Orthodontics",
+      "cost": 1500,
+      "duration": 30,
+      "description": "Braces/Invisalign consult"
+    },
+    {
+      "id": "s08",
+      "code": "SRV-008",
+      "name": "Dental Crown (PFM)",
+      "category": "Prosthodontics",
+      "cost": 18000,
+      "duration": 150,
+      "description": "Porcelain-fused-to-metal crown"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "sup01",
+      "info": {
+        "name": "Smile Supplies Co.",
+        "contactName": "Ana Bautista"
+      },
+      "contact": {
+        "phone": "02-7000-1111",
+        "email": "sales@smilesupplies.ph",
+        "address": "123 Aurora Blvd., QC"
+      },
+      "notes": "Preferred for disposables",
+      "preferred": true,
+      "contacts": [
+        {
+          "id": "sc-01",
+          "role": "Manager",
+          "name": "Ana Bautista",
+          "phone": "02-7000-1111",
+          "email": "ana@smilesupplies.ph",
+          "notes": ""
+        },
+        {
+          "id": "sc-02",
+          "role": "Delivery",
+          "name": "Marco Dizon",
+          "phone": "0917-555-8899",
+          "email": "delivery@smilesupplies.ph",
+          "notes": "Call before 5PM"
+        }
+      ]
+    },
+    {
+      "id": "sup02",
+      "info": {
+        "name": "Dental Depot",
+        "contactName": "Leo Santos"
+      },
+      "contact": {
+        "phone": "02-8000-2222",
+        "email": "hello@dentaldepot.ph",
+        "address": "88 Laurel Ave., QC"
+      },
+      "notes": "",
+      "preferred": false,
+      "contacts": [
+        {
+          "id": "sc-03",
+          "role": "Accounts",
+          "name": "Lara Reyes",
+          "phone": "02-8000-2223",
+          "email": "accounts@dentaldepot.ph",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "sup03",
+      "info": {
+        "name": "OralCare Hub",
+        "contactName": "Rica Gomez"
+      },
+      "contact": {
+        "phone": "02-9001-3344",
+        "email": "support@oralcarehub.ph",
+        "address": "456 P. Tuazon, Cubao"
+      },
+      "notes": "Good pricing on cements",
+      "preferred": false,
+      "contacts": []
+    }
+  ],
+  "stocks": [
+    {
+      "id": "stk01",
+      "productName": "Composite Resin A2",
+      "quantity": 12,
+      "reorderLevel": 5,
+      "reorderQuantity": 20,
+      "supplierId": "sup01",
+      "notes": ""
+    },
+    {
+      "id": "stk02",
+      "productName": "Etching Gel 37%",
+      "quantity": 8,
+      "reorderLevel": 3,
+      "reorderQuantity": 10,
+      "supplierId": "sup01",
+      "notes": ""
+    },
+    {
+      "id": "stk03",
+      "productName": "Lidocaine 2% w/ Epi",
+      "quantity": 30,
+      "reorderLevel": 10,
+      "reorderQuantity": 40,
+      "supplierId": "sup02",
+      "notes": ""
+    },
+    {
+      "id": "stk04",
+      "productName": "Latex Gloves (M)",
+      "quantity": 200,
+      "reorderLevel": 100,
+      "reorderQuantity": 300,
+      "supplierId": "sup01",
+      "notes": ""
+    },
+    {
+      "id": "stk05",
+      "productName": "Surgical Masks",
+      "quantity": 500,
+      "reorderLevel": 200,
+      "reorderQuantity": 600,
+      "supplierId": "sup01",
+      "notes": ""
+    },
+    {
+      "id": "stk06",
+      "productName": "Alginate Powder",
+      "quantity": 15,
+      "reorderLevel": 5,
+      "reorderQuantity": 20,
+      "supplierId": "sup03",
+      "notes": ""
+    },
+    {
+      "id": "stk07",
+      "productName": "Gutta-Percha Points",
+      "quantity": 100,
+      "reorderLevel": 50,
+      "reorderQuantity": 100,
+      "supplierId": "sup02",
+      "notes": ""
+    },
+    {
+      "id": "stk08",
+      "productName": "X-ray Film",
+      "quantity": 60,
+      "reorderLevel": 20,
+      "reorderQuantity": 80,
+      "supplierId": "sup02",
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a01",
+      "patientId": "p01",
+      "serviceId": "s01",
+      "staffId": "st03",
+      "date": "2025-08-20",
+      "time": "09:00",
+      "status": "scheduled",
+      "confirmationStatus": "confirmed",
+      "reminderSent": true,
+      "notes": "First-time cleaning"
+    },
+    {
+      "id": "a02",
+      "patientId": "p01",
+      "serviceId": "s02",
+      "staffId": "st01",
+      "date": "2025-08-25",
+      "time": "10:00",
+      "status": "scheduled",
+      "confirmationStatus": "confirmed",
+      "reminderSent": false,
+      "notes": "Filling #16"
+    },
+    {
+      "id": "a03",
+      "patientId": "p02",
+      "serviceId": "s07",
+      "staffId": "st04",
+      "date": "2025-08-26",
+      "time": "14:00",
+      "status": "scheduled",
+      "confirmationStatus": "pending",
+      "reminderSent": false,
+      "notes": ""
+    },
+    {
+      "id": "a04",
+      "patientId": "p03",
+      "serviceId": "s03",
+      "staffId": "st01",
+      "date": "2025-08-21",
+      "time": "11:00",
+      "status": "completed",
+      "confirmationStatus": "confirmed",
+      "reminderSent": true,
+      "notes": ""
+    },
+    {
+      "id": "a05",
+      "patientId": "p04",
+      "serviceId": "s05",
+      "staffId": "st01",
+      "date": "2025-08-22",
+      "time": "16:00",
+      "status": "completed",
+      "confirmationStatus": "confirmed",
+      "reminderSent": true,
+      "notes": ""
+    },
+    {
+      "id": "a06",
+      "patientId": "p05",
+      "serviceId": "s06",
+      "staffId": "st01",
+      "date": "2025-08-28",
+      "time": "13:00",
+      "status": "scheduled",
+      "confirmationStatus": "pending",
+      "reminderSent": false,
+      "notes": ""
+    },
+    {
+      "id": "a07",
+      "patientId": "p06",
+      "serviceId": "s01",
+      "staffId": "st01",
+      "date": "2025-08-19",
+      "time": "15:00",
+      "status": "scheduled",
+      "confirmationStatus": "confirmed",
+      "reminderSent": true,
+      "notes": ""
+    },
+    {
+      "id": "a08",
+      "patientId": "p02",
+      "serviceId": "s02",
+      "staffId": "st01",
+      "date": "2025-08-29",
+      "time": "10:30",
+      "status": "scheduled",
+      "confirmationStatus": "pending",
+      "reminderSent": false,
+      "notes": ""
+    },
+    {
+      "id": "a09",
+      "patientId": "p03",
+      "serviceId": "s04",
+      "staffId": "st01",
+      "date": "2025-08-30",
+      "time": "09:30",
+      "status": "scheduled",
+      "confirmationStatus": "pending",
+      "reminderSent": false,
+      "notes": ""
+    },
+    {
+      "id": "a10",
+      "patientId": "p06",
+      "serviceId": "s08",
+      "staffId": "st04",
+      "date": "2025-09-02",
+      "time": "11:00",
+      "status": "scheduled",
+      "confirmationStatus": "pending",
+      "reminderSent": false,
+      "notes": ""
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv01",
+      "date": "2025-08-19",
+      "patientId": "p06",
+      "patientName": "Ivy Ramos",
+      "serviceId": "s01",
+      "serviceName": "Oral Prophylaxis",
+      "status": "paid",
+      "total": 1800,
+      "paymentType": "Cash"
+    },
+    {
+      "id": "inv02",
+      "date": "2025-08-20",
+      "patientId": "p01",
+      "patientName": "Alvin Reyes",
+      "serviceId": "s01",
+      "serviceName": "Oral Prophylaxis",
+      "status": "paid",
+      "total": 1800,
+      "paymentType": "GCash"
+    },
+    {
+      "id": "inv03",
+      "date": "2025-08-21",
+      "patientId": "p03",
+      "patientName": "Jerome Santos",
+      "serviceId": "s03",
+      "serviceName": "Tooth Extraction (Simple)",
+      "status": "paid",
+      "total": 3000,
+      "paymentType": "Card"
+    },
+    {
+      "id": "inv04",
+      "date": "2025-08-22",
+      "patientId": "p04",
+      "patientName": "Celine Lim",
+      "serviceId": "s05",
+      "serviceName": "Dental X-ray",
+      "status": "unpaid",
+      "total": 800,
+      "paymentType": "Cash"
+    },
+    {
+      "id": "inv05",
+      "date": "2025-08-25",
+      "patientId": "p01",
+      "patientName": "Alvin Reyes",
+      "serviceId": "s02",
+      "serviceName": "Tooth Filling (Composite)",
+      "status": "paid",
+      "total": 2500,
+      "paymentType": "Card"
+    },
+    {
+      "id": "inv06",
+      "date": "2025-08-26",
+      "patientId": "p02",
+      "patientName": "Dianne Garcia",
+      "serviceId": "s07",
+      "serviceName": "Orthodontic Consultation",
+      "status": "unpaid",
+      "total": 1500,
+      "paymentType": "Cash"
+    },
+    {
+      "id": "inv07",
+      "date": "2025-08-28",
+      "patientId": "p05",
+      "patientName": "Marvin Cruz",
+      "serviceId": "s06",
+      "serviceName": "Teeth Whitening",
+      "status": "paid",
+      "total": 9000,
+      "paymentType": "Bank Transfer"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay01",
+      "date": "2025-08-19",
+      "invoiceId": "inv01",
+      "amount": 1800,
+      "method": "Cash",
+      "notes": "Full payment"
+    },
+    {
+      "id": "pay02",
+      "date": "2025-08-20",
+      "invoiceId": "inv02",
+      "amount": 1800,
+      "method": "GCash",
+      "notes": "Full payment"
+    },
+    {
+      "id": "pay03",
+      "date": "2025-08-21",
+      "invoiceId": "inv03",
+      "amount": 3000,
+      "method": "Card",
+      "notes": "Full payment"
+    },
+    {
+      "id": "pay05",
+      "date": "2025-08-25",
+      "invoiceId": "inv05",
+      "amount": 2500,
+      "method": "Card",
+      "notes": "Full payment"
+    },
+    {
+      "id": "pay07",
+      "date": "2025-08-28",
+      "invoiceId": "inv07",
+      "amount": 9000,
+      "method": "Bank Transfer",
+      "notes": "Full payment"
+    }
+  ],
+  "bills": [
+    {
+      "id": "bill01",
+      "date": "2025-08-26",
+      "supplierId": "sup02",
+      "total": 5000,
+      "status": "unpaid",
+      "notes": "Alginate & X-ray film"
+    },
+    {
+      "id": "bill02",
+      "date": "2025-08-20",
+      "supplierId": "sup01",
+      "total": 3200,
+      "status": "paid",
+      "notes": "Gloves and disposables"
+    }
+  ],
+  "billPayments": [
+    {
+      "id": "bp01",
+      "date": "2025-08-21",
+      "billId": "bill02",
+      "amount": 3200,
+      "method": "Bank Transfer",
+      "notes": "Paid in full"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp01",
+      "date": "2025-08-28",
+      "category": "Supplies",
+      "description": "Composite resin",
+      "supplierId": "sup01",
+      "method": "Cash",
+      "amount": 1800,
+      "notes": "Walk-in purchase"
+    },
+    {
+      "id": "exp02",
+      "date": "2025-08-22",
+      "category": "Imaging",
+      "description": "X-ray film pack",
+      "supplierId": "sup02",
+      "method": "Card",
+      "amount": 2400,
+      "notes": ""
+    }
+  ]
+}
